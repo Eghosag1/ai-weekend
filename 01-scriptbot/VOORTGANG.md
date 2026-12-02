@@ -127,3 +127,9 @@ Eghosa) en de open vragen hieronder.
 - Eghosa wil toch filminstructies, maar concreet; b-roll toont wat er in die take gezegd wordt. Per hook en take één regel
   Filmen: spreker (plek + actie), spreker + beeld erachter, b-roll (één shot per gezegd ding, ±5 s), of niets
   (calculatorbody: schone audiotake). Shootlijst per plek terug; de bot vraagt weer waar er gefilmd wordt. Montage blijft weg.
+
+### 2/12: 1.3.0, referentievideo R1 (PR #1 van Gini)
+- Gini voegde `references/referenties.md` toe: een werfvideo plat dak als voorbeeld voor tekst en shots (spreker weinig in
+  beeld, stem loopt door over drone → wijd → close-up → macro, eindshot met het team). Nagekeken en gemerged; verduidelijkt
+  dat 2-3 s per beeld de montage is en filmen ±5 s per shot blijft.
+- Open vraag: schrijfrechten voor Gini op Red-Pepper-Antwerp/scriptbot (wacht op Eghosa).
