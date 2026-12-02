@@ -132,4 +132,4 @@ Eghosa) en de open vragen hieronder.
 - Gini voegde `references/referenties.md` toe: een werfvideo plat dak als voorbeeld voor tekst en shots (spreker weinig in
   beeld, stem loopt door over drone → wijd → close-up → macro, eindshot met het team). Nagekeken en gemerged; verduidelijkt
   dat 2-3 s per beeld de montage is en filmen ±5 s per shot blijft.
-- Open vraag: schrijfrechten voor Gini op Red-Pepper-Antwerp/scriptbot (wacht op Eghosa).
+- Gini (021Gini) krijgt schrijfrechten op alleen Red-Pepper-Antwerp/scriptbot, zonder bescherming van main (Eghosa 2/12, optie 2). Uitnodiging verstuurd.
